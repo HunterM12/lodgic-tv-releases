@@ -1,0 +1,8 @@
+{
+  "versionCode": 1100,
+  "versionName": "0.11.0",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.11.0/Lodgic-TV-v0.11.0.apk",
+  "sha256": "97f3410128a632c5beefb5378ef0f53afeb943c74a7be5087062a7d2e2e99901",
+  "notes": "Lodgic TV v0.11.0: 661 live channels, self-updates, Home button, staff menu, more apps, faster.",
+  "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
+}
