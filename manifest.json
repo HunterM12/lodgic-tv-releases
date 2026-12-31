@@ -1,8 +1,8 @@
 {
-  "versionCode": 1310,
-  "versionName": "0.13.1",
-  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.1/Lodgic-TV-v0.13.1.apk",
-  "sha256": "542d46cf6919aa534d3fce4c6a6ed9fe280f467724225c15adf9c87764938c6c",
-  "notes": "Lodgic TV v0.13.1: easier remote navigation in the Live TV guide and Lobby Controls, channels load more automatically, Kansas & Midwest channels moved into Local News, rebuilt Home screen.",
+  "versionCode": 1320,
+  "versionName": "0.13.2",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.2/Lodgic-TV-v0.13.2.apk",
+  "sha256": "6ad15564d79f4a66b2d43df5238c7f100b9671d90d82f39f49a36883077b8af7",
+  "notes": "v0.13.2: scenic Home screen with frosted cards & large QR codes, real streaming app logos, sharper Live TV HD ramp-up with Info stream stats, and a taller Live TV channel guide.",
   "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
 }
