@@ -1,8 +1,8 @@
 {
-  "versionCode": 1210,
-  "versionName": "0.12.1",
-  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.12.1/Lodgic-TV-v0.12.1.apk",
-  "sha256": "966060e0957cf77384ae920af17f7182ea62bc78cb8a76b7d504e209b7b3658b",
-  "notes": "Matches the live hotel backend: respects disabled booking and giveaway settings, resumes pending late checkout payments, closes expired payment codes, and applies dashboard picture, sound and message commands.",
+  "versionCode": 1300,
+  "versionName": "0.13.0",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.0/Lodgic-TV-v0.13.0.apk",
+  "sha256": "3ee73b31178bfe1d37f5b47e5e8874c1ca27eaf08479433297d003fa6756be4e",
+  "notes": "2,032 verified live channels (23 categories), Sleep Timer, Closed Captions, Night Volume Cap, NWS Severe-Weather Alerts & Tornado Takeover, Extend-Stay card, Pinned Popular Channels, and remote channel refresh",
   "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
 }
