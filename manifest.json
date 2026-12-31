@@ -1,8 +1,8 @@
 {
-  "versionCode": 1330,
-  "versionName": "0.13.3",
-  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.3/Lodgic-TV-v0.13.3.apk",
-  "sha256": "d6603b36d5c74083957053265eb13b4171a180c2c468613acb81e59e0c3941ca",
-  "notes": "v0.13.3: redesigned Home screen with a rotating hotel banner and quick actions, and full 16:9 streaming app tiles.",
+  "versionCode": 1400,
+  "versionName": "0.14.0",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.14.0/Lodgic-TV-v0.14.0.apk",
+  "sha256": "da8f39e5451a2bc658e0add22de3eb497cc4d6f4c27f2106ba1f55fd0e806837",
+  "notes": "Channels v6 (1,967 channels) built in. Duplicate channels are grouped in the guide, channel search with the on-screen keyboard or voice, favorites kept after renumbering, and room messages open as a card that OK or Back dismisses.",
   "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
 }
