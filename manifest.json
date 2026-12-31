@@ -1,8 +1,8 @@
 {
-  "versionCode": 1110,
-  "versionName": "0.11.1",
-  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.11.1/Lodgic-TV-v0.11.1.apk",
-  "sha256": "f9939960260b923b25b3a8a6061a000e85e050cfb07a0243214eb4b8ea54932d",
-  "notes": "Fixes Live TV guide jumping to Home when changing categories; solid full-screen Room requests panel; buttons no longer clipped; Lobby Controls redesigned into Presets, Pictures and Sounds with more choices.",
+  "versionCode": 1200,
+  "versionName": "0.12.0",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.12.0/Lodgic-TV-v0.12.0.apk",
+  "sha256": "8e23b4eb5e06356327d684c171173e8c4d59f5683a8225a63a1f1cdb93b9a18f",
+  "notes": "v0.12.0: Book-direct QR (Home, Hotel, Lobby rotation), paid late checkout UI + QR payment flow, checkout-morning giveaway card, Device Owner automatic streaming app sign-out + silent updates + persistent Home launcher, TV dashboard telemetry/commands/messages (including Lobby Mode), and instant channel flipping with warm player prebuffering + HLS playlist caching.",
   "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
 }
