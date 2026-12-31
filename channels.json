@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "generated": "2026-12-30",
  "source": "Curated from public US/English/Spanish FAST & iptv-org HLS lists; each URL live-verified (playlist + variant + media segment with AndroidXMedia3/1.3.1) on 2026-12-30",
  "channels": [
@@ -9493,7 +9493,7 @@
   {
    "number": "1701",
    "name": "Heartland Web",
-   "category": "Kansas & Midwest",
+   "category": "Local News",
    "url": "https://jmp2.uk/plu-61f07513227feb00073ee6bc.m3u8",
    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png",
    "tvgId": "Heartland.us@Web"
@@ -10069,7 +10069,7 @@
   {
    "number": "1702",
    "name": "KMTV",
-   "category": "Kansas & Midwest",
+   "category": "Local News",
    "url": "https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8",
    "logoUrl": "https://i.imgur.com/hRqX1wW.png",
    "tvgId": "KMTV.uk@SD"

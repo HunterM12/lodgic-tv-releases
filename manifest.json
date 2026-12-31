@@ -1,8 +1,8 @@
 {
-  "versionCode": 1300,
-  "versionName": "0.13.0",
-  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.0/Lodgic-TV-v0.13.0.apk",
-  "sha256": "3ee73b31178bfe1d37f5b47e5e8874c1ca27eaf08479433297d003fa6756be4e",
-  "notes": "2,032 verified live channels (23 categories), Sleep Timer, Closed Captions, Night Volume Cap, NWS Severe-Weather Alerts & Tornado Takeover, Extend-Stay card, Pinned Popular Channels, and remote channel refresh",
+  "versionCode": 1310,
+  "versionName": "0.13.1",
+  "apkUrl": "https://github.com/HunterM12/lodgic-tv-releases/releases/download/v0.13.1/Lodgic-TV-v0.13.1.apk",
+  "sha256": "542d46cf6919aa534d3fce4c6a6ed9fe280f467724225c15adf9c87764938c6c",
+  "notes": "Lodgic TV v0.13.1: easier remote navigation in the Live TV guide and Lobby Controls, channels load more automatically, Kansas & Midwest channels moved into Local News, rebuilt Home screen.",
   "channelsUrl": "https://raw.githubusercontent.com/HunterM12/lodgic-tv-releases/main/channels.json"
 }
